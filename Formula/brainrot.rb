@@ -1,8 +1,8 @@
 class Brainrot < Formula
   desc "Doomscroll terminal visualizers like reels"
   homepage "https://github.com/bel-aj/brainrot"
-  url "https://github.com/bel-aj/brainrot/archive/refs/tags/v1.5.0.tar.gz"
-  sha256 "55e29d25912aa9a17ea134bab87f6e7cb2a06b3365eeda587d0dc6c6a95f789f"
+  url "https://github.com/bel-aj/brainrot/archive/refs/tags/v1.6.0.tar.gz"
+  sha256 "2e520e98dcc12fadbf04532acf61e046ef53cbf619323efc7591f9d013a2a4c5"
   license "MIT"
 
   depends_on "bash"
