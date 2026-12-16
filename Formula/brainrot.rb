@@ -1,8 +1,8 @@
 class Brainrot < Formula
   desc "Doomscroll terminal visualizers like reels"
   homepage "https://github.com/bel-aj/brainrot"
-  url "https://github.com/bel-aj/brainrot/archive/refs/tags/v1.1.0.tar.gz"
-  sha256 "bae39cfe4bb3c8a8f0a7c248643c0fe51d4cf0b896f2b7718ec485741a0d8225"
+  url "https://github.com/bel-aj/brainrot/archive/refs/tags/v1.1.1.tar.gz"
+  sha256 "bcd458f28f5b1fcfbc24eebde3311a98565d501bd8218ec75a0eda34712670bc"
   license "MIT"
 
   depends_on "asciiquarium"
@@ -11,7 +11,6 @@ class Brainrot < Formula
   depends_on "cmatrix"
   depends_on "cowsay"
   depends_on "fortune"
-  depends_on "nyancat"
   depends_on "pipes-sh"
   depends_on "python@3.15"
   depends_on "sl"
